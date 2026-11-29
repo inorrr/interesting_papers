@@ -4254,3 +4254,24 @@ questions about who gets represented and about research ethics regulation in Bra
 paper closes with an agenda of open problems. As part of its method, it reports that the
 review itself used an LLM as research assistant, and it discusses what that implies.
 
+### 2026-11-29 - MidasTUI: Instant Tangible User Interfaces for Wearable Displays using Everyday Objects
+
+- **arXiv:** [2611.34945v1](http://arxiv.org/abs/2611.34945v1)
+- **PDF:** [2611.34945v1.pdf](https://arxiv.org/pdf/2611.34945v1)
+- **Authors:** Wen Ying, Xuweiyi Chen, Zezhou Cheng, Seongkook Heo
+- **Published:** 2026-11-25
+- **Categories:** cs.HC
+- **Summary:** While wearable displays can bring digital workspaces anywhere, interaction remains
+limited by mid-air gestures that lack tactile feedback and induce fatigue, or
+controllers that are cumbersome to carry. We present MidasTUI, a system that instantly
+transforms arbitrary everyday objects into opportunistic tangible user interfaces
+through brief interaction demonstrations. For example, a user can slide an earbud case
+across a table as a mouse, enabling opportunistic interaction without carrying a
+dedicated input device. MidasTUI detects when a user is holding and moving an object
+using the wearable display camera and a Transformer-based temporal classifier. It then
+infers the intended input modality (e.g., slider, mouse, keypad) from hand movement and
+maps the tracked hand-object interaction to an application function. Our evaluations
+demonstrate reliable cross-object and cross-user generalization. A comparative user
+study further shows that grounding interaction in everyday objects reduces physical
+burden and improves perceived usability and control relative to mid-air interaction.
+
