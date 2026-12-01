@@ -4275,3 +4275,24 @@ demonstrate reliable cross-object and cross-user generalization. A comparative u
 study further shows that grounding interaction in everyday objects reduces physical
 burden and improves perceived usability and control relative to mid-air interaction.
 
+### 2026-11-30 - RealityTrace: An Extended Reality Interface for Human-AI Embodied Problem Solving
+
+- **arXiv:** [2611.39219v1](http://arxiv.org/abs/2611.39219v1)
+- **PDF:** [2611.39219v1.pdf](https://arxiv.org/pdf/2611.39219v1)
+- **Authors:** Yunhao Luo, Arthur Caetano, Irene Li, Tobias Höllerer, Misha Sra
+- **Published:** 2026-11-29
+- **Categories:** cs.HC
+- **Summary:** While XR-based task guidance has been widely explored through in-situ visualizations and
+step-by-step instructions, these systems assume predefined procedures and documented
+solutions. Many real-world physical problems lack this structure, requiring users to
+form hypotheses, test approaches, and backtrack through multiple possible solution
+paths. We present RealityTrace, an XR interface designed to support process documenting
+and tracing during open-ended, embodied problem solving. RealityTrace helps users
+externalize observations, track hypotheses, and record intermediate actions directly
+within the physical workspace. This supports tasks such as hardware debugging, device
+repair, and multi-path puzzles, where neither the user nor the system has prior
+knowledge of the solution. By capturing the embodied problem-solving process as it
+unfolds, RealityTrace enables users to revisit previously attempted procedures, organize
+alternative approaches, and share documented solution paths and outcomes for
+collaborative problem solving.
+
