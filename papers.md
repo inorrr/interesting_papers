@@ -4296,3 +4296,26 @@ unfolds, RealityTrace enables users to revisit previously attempted procedures, 
 alternative approaches, and share documented solution paths and outcomes for
 collaborative problem solving.
 
+### 2026-12-03 - Human-AI Chain-of-Thought, a collaborative workspace for sensemaking, visualization, steering, validation, and trust
+
+- **arXiv:** [2611.40014v1](http://arxiv.org/abs/2611.40014v1)
+- **PDF:** [2611.40014v1.pdf](https://arxiv.org/pdf/2611.40014v1)
+- **Authors:** Nathan Conklin, Chris North
+- **Published:** 2026-11-29
+- **Categories:** cs.HC
+- **Summary:** In long conversations with reasoning models, prompts, answers, assumptions, evidence,
+and intermediate reasoning are spread across interfaces, making them difficult to
+inspect or revise together. We propose Human-AI Chain-of-Thought, a persistent
+collaborative workspace in which users can inspect and revise the record of their
+reasoning with an AI. Knowledge Cards link each exchange to available reasoning
+artifacts, provenance, and reconstructed reasoning structures. Users inspect these
+through linked textual and graphical views. Proposed branch-based interactions let users
+annotate, challenge, endorse, and selectively revise the context used for subsequent
+generation. Multiscale navigation and consequence-guided attention are intended to help
+users inspect long reasoning histories. The observability requirements distinguish
+generated rationales, external evidence, mechanistic measurements, and activation-based
+readouts. We present a prototype and an evaluation agenda for comprehension, steering,
+and calibrated reliance. We argue that explainable AI should help users inspect and
+revise shared reasoning throughout a conversation, as well as explain individual
+answers.
+
