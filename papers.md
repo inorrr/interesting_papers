@@ -4319,3 +4319,25 @@ and calibrated reliance. We argue that explainable AI should help users inspect 
 revise shared reasoning throughout a conversation, as well as explain individual
 answers.
 
+### 2026-12-04 - AreaCatcher: Microgesture-Based Quasi-mode Parallel Multi-selection for Gaze+Pinch
+
+- **arXiv:** [2612.05181v1](http://arxiv.org/abs/2612.05181v1)
+- **PDF:** [2612.05181v1.pdf](https://arxiv.org/pdf/2612.05181v1)
+- **Authors:** Jinwook Kim, Chaeeun Lee, Hemant Bhaskar Surale, Seokjun Kang, Sang Ho Yoon, Jeongmi Lee, et al.
+- **Published:** 2026-12-03
+- **Categories:** cs.HC
+- **Summary:** Multi-target interaction is essential to better support productivity in XR, yet the
+standard Gaze+Pinch model lacks seamless support for parallel multi-selection.
+Furthermore, while microgestures expand input expressivity, their practical integration
+with the primary Gaze+Pinch paradigm remains a critical gap in current research. To
+address this gap, we propose AreaCatcher, a set of techniques for entering quasi-modes
+and specifying a target area using eyes and hands alone. In a systematic user
+evaluation, we investigated the design space of three quasi-modes (semi-pinch,
+microgesture tap, and middle-finger pinch) paired with two area-selection approaches
+(hand-, gaze-pointing). The results revealed a clear speed-accuracy trade-off: the semi-
+pinch was the fastest but prone to false activations, and users strongly preferred
+pairing it with gaze-driven area definition, which maximized usability and significantly
+reduced hand movement, errors, and physical effort. We demonstrate its utility in rapid
+file management and object control scenarios. Overall, AreaCatcher advances XR
+productivity through efficient multi-target manipulation.
+
