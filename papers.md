@@ -4341,3 +4341,25 @@ reduced hand movement, errors, and physical effort. We demonstrate its utility i
 file management and object control scenarios. Overall, AreaCatcher advances XR
 productivity through efficient multi-target manipulation.
 
+### 2026-12-05 - Persuading Metrics: How User Evaluation Data Shapes Professional Designers' Willingness to Reject Dark Patterns
+
+- **arXiv:** [2612.04421v1](http://arxiv.org/abs/2612.04421v1)
+- **PDF:** [2612.04421v1.pdf](https://arxiv.org/pdf/2612.04421v1)
+- **Authors:** Hauke Sandhaus, Doris Maria Rhomberg, Helen Nissenbaum
+- **Published:** 2026-12-01
+- **Categories:** cs.HC
+- **Summary:** In product practice, UX evaluation tools are often treated as neutral measurement
+instruments, yet the metrics designers see may determine what they can recognize as
+ethically problematic. In a randomized three-condition experiment, 141 UX professionals
+evaluated social media interfaces containing dark patterns, with or without dashboards
+summarizing ratings from 126 users. When dashboards included persuasion-focused items
+alongside standard User Experience Questionnaire (UEQ) data, designers rejected
+manipulative interfaces at nearly double the rate of a no-data baseline (56.2% vs.
+30.0%); UEQ data alone produced an intermediate shift (43.9%). Confidence stayed high:
+designers without evaluation data were confidently uncalibrated. Analysis of 1,403
+written justifications showed that persuasion-focused data shifted reasoning from
+business-focused and aesthetic reasoning toward manipulation awareness and ethics-
+focused reasoning. We introduce indecent persuasion, behavioral influence users
+experience as pressuring, addictive, covert, or deceptive, as a dimension of user
+experience standard instruments fail to capture.
+
