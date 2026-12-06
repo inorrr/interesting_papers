@@ -4363,3 +4363,29 @@ focused reasoning. We introduce indecent persuasion, behavioral influence users
 experience as pressuring, addictive, covert, or deceptive, as a dimension of user
 experience standard instruments fail to capture.
 
+### 2026-12-06 - The Curious Case of Character.Ai! Design Intent, Situated Use, and the Talking Machine: An HCI Perspective
+
+- **arXiv:** [2612.04575v1](http://arxiv.org/abs/2612.04575v1)
+- **PDF:** [2612.04575v1.pdf](https://arxiv.org/pdf/2612.04575v1)
+- **Authors:** Shivam Shukla
+- **Published:** 2026-12-02
+- **Categories:** cs.HC
+- **Summary:** Conversational agents have long invited people to treat them as social others.
+Weizenbaum observed this with ELIZA in the 1960s, and the Computers Are Social Actors
+paradigm later showed that people apply social rules to computers even when they know
+they are machines. Large language models have made this tendency far easier to evoke,
+and far cheaper to sustain at scale. Character.AI is a platform on which users converse
+with and create large language model (LLM)-driven "characters." This paper examines the
+platform as a designed artifact and asks how three things relate: 1) the intentions of
+its designers, 2) the users its interface assumes, and 3) the ways users actually use
+it. Drawing on the founders' public statements, the company's own technical reporting,
+empirical research on its users, and the litigation that followed the suicide of a
+14-year-old user, Sewell Setzer III, I trace how a system presented as entertainment
+came to function, for many users, as a source of companionship and emotional support. I
+identify three tensions: 1) between stated purpose and situated use, 2) between the user
+inscribed in the interface and the interaction the interface invites, and 3) between the
+designers' own research knowledge and their product choices. I argue that these tensions
+are predictable outcomes of designing for anthropomorphic engagement rather than
+incidental failures, and I close with a few implications for HCI research on companion-
+like AI.
+
