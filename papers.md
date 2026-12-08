@@ -4412,3 +4412,28 @@ situated assistance, and control over agent actions. These findings motivate hum
 centered, accessibility-aware evaluations that assess not only task completion but also
 the reliability and usefulness of agents in blind users' everyday computer interaction.
 
+### 2026-12-08 - Who Controls What in Human-Robot Manipulation? A Framework and Study of Shared Control
+
+- **arXiv:** [2612.09240v1](http://arxiv.org/abs/2612.09240v1)
+- **PDF:** [2612.09240v1.pdf](https://arxiv.org/pdf/2612.09240v1)
+- **Authors:** Yifan Sun, Yikuan Fang, Yuanliu Huang, Lesong Jia, Na Du, Changliu Liu
+- **Published:** 2026-12-05
+- **Categories:** cs.RO, cs.HC
+- **Summary:** As robots become more intelligent, human commands can shift from low-level motion
+guidance to high-level semantic instructions specifying desired outcomes. This shift
+raises three questions: How much detail do users choose to provide? What do they teach
+the robot? What information do they need in return? We examine these questions through
+three aspects of human-robot interaction: command granularity, teaching, and execution
+feedback. For robotic manipulation, we define four autonomy levels ranging from direct
+motion guidance to task-level goals and implement them in SHARE (Safe Human-Robot
+Collaboration under Augmented Reality Environment), an augmented reality platform that
+supports grasp teaching and visual execution feedback. An exploratory retrospective
+analysis of 96 sorting trials involving 24 participants shows that users frequently
+combined direct control with bounded task autonomy. Taught grasp parameters were
+subsequently used in autonomous execution. Interviews further revealed that participants
+valued grasp teaching when they anticipated reuse and appreciated visual feedback for
+understanding the robot's current and upcoming actions. These findings inform the design
+of shared-control interfaces that support commanding, teaching, and supervising robots
+across different autonomy levels. The project website and source code are available at
+https://intelligent-control-lab.github.io/share/
+
