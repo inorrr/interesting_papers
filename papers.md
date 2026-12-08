@@ -4389,3 +4389,26 @@ are predictable outcomes of designing for anthropomorphic engagement rather than
 incidental failures, and I close with a few implications for HCI research on companion-
 like AI.
 
+### 2026-12-07 - When AI Agents Fall Short: Evaluating Computer-Use Agents for Nonvisual Interaction
+
+- **arXiv:** [2612.07780v1](http://arxiv.org/abs/2612.07780v1)
+- **PDF:** [2612.07780v1.pdf](https://arxiv.org/pdf/2612.07780v1)
+- **Authors:** Satwik Ram Kodandaram, Monalika Padma Reddy, Xiaojun Bi, Jiawei Zhou, IV Ramakrishnan, Vikas Ashok
+- **Published:** 2026-12-04
+- **Categories:** cs.AI, cs.CL, cs.HC
+- **Summary:** Existing evaluations of computer-use agents (CUAs) largely rely on predefined benchmark
+tasks and end-to-end success metrics, offering limited insight into everyday use. They
+seldom consider accessibility, leaving it unclear how effectively CUAs support blind
+screen-reader users navigating visually complex applications. We present a human-
+centered evaluation grounded in real-world interaction data from a three-week diary
+study with 8 blind screen-reader users. Using OLLA, a screen-reader-accessible CUA
+prototype, participants issued 1,258 commands across 12 desktop applications. We
+evaluated five CUAs on these participant-generated commands using task outcomes, step-
+level progress, and execution traces, complemented by interviews. The best-performing
+agent completed 52.5% of commands, while its partially completed attempts achieved 68.3%
+of required steps on average. Failures involved interface grounding, constraint
+tracking, and task termination; participants also emphasized contextual explanations,
+situated assistance, and control over agent actions. These findings motivate human-
+centered, accessibility-aware evaluations that assess not only task completion but also
+the reliability and usefulness of agents in blind users' everyday computer interaction.
+
