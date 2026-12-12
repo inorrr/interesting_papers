@@ -4483,3 +4483,26 @@ situated presentation in the physical world. We identify three research challeng
 heads-up agentic interaction: low-friction specification, glanceable but information-
 rich monitoring, and precise correction.
 
+### 2026-12-12 - Spatial++: Investigations in Embodied Interaction Configurations for Co-Creating with Real-Time Generative AI
+
+- **arXiv:** [2612.15248v1](http://arxiv.org/abs/2612.15248v1)
+- **PDF:** [2612.15248v1.pdf](https://arxiv.org/pdf/2612.15248v1)
+- **Authors:** Summer Chao, Dina El-Zanfaly
+- **Published:** 2026-12-09
+- **Categories:** cs.HC, cs.ET, cs.MM
+- **Summary:** Recent advances in real-time generative AI enable evolving outputs, yet how embodied and
+spatial interactions support creative engagement beyond screen-based input remains
+underexplored. We present a research-through-design investigation of three embodied
+interaction probes: a tangible probe using colored clay, a sound-based probe using
+musical instruments, and a probe using hand poses and movements. Through a user study (N
+= 24), we examined how these configurations shaped sense-making, interaction strategies,
+perceived agency, and co-creation. Our findings show that embodied action enabled
+immediate exploration and real-time feedback supported experimentation, but perceived
+agency depended on legible action-output relationships. Participants described co-
+creation when they recognized their influence while AI introduced variation; when that
+influence was obscured, unpredictability was experienced as reduced control. Prior
+embodied experience shaped which configurations felt intuitive. We contribute design
+considerations for embodied, real-time human-AI co-creation, centered on legible
+mappings, recognizable human influence, adjustable generative variation, and diverse
+forms of embodied expression.
+
