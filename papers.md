@@ -4506,3 +4506,32 @@ considerations for embodied, real-time human-AI co-creation, centered on legible
 mappings, recognizable human influence, adjustable generative variation, and diverse
 forms of embodied expression.
 
+### 2026-12-13 - Designing Persistent Musical Metaverses: A Multi-Dimensional Framework for Interaction, Collaboration and Creative Space Organization
+
+- **arXiv:** [2612.13255v1](http://arxiv.org/abs/2612.13255v1)
+- **PDF:** [2612.13255v1.pdf](https://arxiv.org/pdf/2612.13255v1)
+- **Authors:** Michel Buffa, Adam Mir-Sadjadi, Samuel Demont, Yassine Qat, Pierre Constantin, Florent Robert, et al.
+- **Published:** 2026-12-08
+- **Categories:** cs.HC
+- **Summary:** Persistent Musical Metaverses are immersive virtual environments where musicians create,
+collaborate, and develop musical projects over extended periods. While existing Musical
+XR systems have primarily focused on immersive interaction and virtual instruments, they
+provide limited support for organizing collaborative activities and ensuring the long-
+term continuity of creative work. This paper proposes a multi-dimensional framework for
+designing Persistent Musical Metaverses, structured around three complementary design
+dimensions: Interaction, Collaboration, and Creative Space Organization. Unlike these
+functional dimensions, Persistence is treated as a transversal design principle
+preserving their state across successive sessions and enabling creative continuity over
+time. The framework is instantiated through WAM Jam Party, an open WebXR platform based
+on the Web Audio Modules (WAM) standard. The Interaction dimension supports modular
+immersive instruments and expressive gesture-to-sound mappings; the Collaboration
+dimension introduces workspace awareness, acoustic territories, and configurable
+collaborative roles; and the Creative Space Organization dimension structures persistent
+identities, projects, reusable collaborative sessions, and sharing mechanisms supporting
+long-term creative communities. A formative qualitative evaluation has been designed
+with musicians and instructors from the Nice Conservatory of Music to assess the
+artistic and pedagogical relevance of the proposed framework. Beyond its implementation,
+this work argues that future Musical Metaverses should be designed by jointly
+considering interaction, collaboration, creative space organization, and transversal
+persistence as complementary foundations.
+
