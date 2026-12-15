@@ -4535,3 +4535,26 @@ this work argues that future Musical Metaverses should be designed by jointly
 considering interaction, collaboration, creative space organization, and transversal
 persistence as complementary foundations.
 
+### 2026-12-15 - MCP-Web: Effortlessly Exposing Frontend State, Actions, and UIs as Tools to AI Agents at Scale
+
+- **arXiv:** [2612.19621v1](http://arxiv.org/abs/2612.19621v1)
+- **PDF:** [2612.19621v1.pdf](https://arxiv.org/pdf/2612.19621v1)
+- **Authors:** Fritz Lekschas, Emily Reif
+- **Published:** 2026-12-12
+- **Categories:** cs.SE, cs.AI, cs.CL, cs.HC
+- **Summary:** AI agents that operate web apps can increase accessibility and productivity, but users
+should be able to take over at any point. Such human-AI parity is hard to achieve when
+agents act through a different path than the user, such as a backend MCP server. We
+argue that designing a web app around declarative reactive state makes parity
+straightforward: every state only needs to be reachable by the user through the GUI and
+by the agent through tools generated from the state's schema. For large schemas, the
+tools are the hard part: strict tool calling rejects them, and it remains unclear which
+alternative works best. We present MCP-Web, a set of open-source libraries that expose a
+web app's state, actions, and UI as Model Context Protocol (MCP) tools even when the
+state is large. To find a scalable design, we compared JSON and code interfaces, with
+one tool for the whole schema or many small tools, on three visualization grammars with
+schemas of 42k to 385k tokens, using six model settings over 4,320 generations. With
+full documentation, one JSON or code tool reached similar quality, but many small tools
+averaged 9-19x more tokens than one program calling them. Hence, MCP-Web defaults to
+JSON tools and offers a code tool with a schema index for large schemas.
+
