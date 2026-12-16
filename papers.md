@@ -4558,3 +4558,28 @@ full documentation, one JSON or code tool reached similar quality, but many smal
 averaged 9-19x more tokens than one program calling them. Hence, MCP-Web defaults to
 JSON tools and offers a code tool with a schema index for large schemas.
 
+### 2026-12-16 - Sipping Wine in VR: Enhancing Immersed Product Testing Research with Mixed Reality Interactions
+
+- **arXiv:** [2612.24885v1](http://arxiv.org/abs/2612.24885v1)
+- **PDF:** [2612.24885v1.pdf](https://arxiv.org/pdf/2612.24885v1)
+- **Authors:** Imogen Barker, Martin Flintham, Rebecca Ford, Qian Yang
+- **Published:** 2026-12-15
+- **Categories:** cs.HC
+- **Summary:** Immersive product testing studies digitally recreate relevant physical environments to
+understand contextual effects on product experiences. However, they often break
+immersion by requiring participants to transition out of the virtual environment to
+allow product interactions and data collection. Immersive methods that combine physical
+product interactions with data collection are required to minimise these transitions.
+Moreover, conducting product testing requires facilitation by the researcher running the
+study, which is problematised by the immersion of the participant. We present a platform
+that integrates augmented virtuality through passthrough, enabling users to interact
+with physical objects within virtual environments. This is complemented by custom
+glassware, which further affords natural wine-drinking behaviours while wearing Head-
+Mounted Displays. Users completed a semi-self-facilitated study journey through various
+virtual environments, providing real-time responses via embodied interactions with
+virtual questionnaire interfaces. We present findings from a qualitative study using
+this approach to trial wine consumption in virtual contexts. We present lessons for
+integrating mixed-reality interactions into product testing studies, combining physical
+consumables with virtual content and introducing in-situ data collection to reduce
+disruptive transitions.
+
