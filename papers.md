@@ -4583,3 +4583,24 @@ integrating mixed-reality interactions into product testing studies, combining p
 consumables with virtual content and introducing in-situ data collection to reduce
 disruptive transitions.
 
+### 2026-12-16 - A Lightweight Standalone VR Environment for Procedural Lunar Gateway Training: Design, Implementation and Preliminary Evaluation
+
+- **arXiv:** [2612.24266v1](http://arxiv.org/abs/2612.24266v1)
+- **PDF:** [2612.24266v1.pdf](https://arxiv.org/pdf/2612.24266v1)
+- **Authors:** Azamat Maraimbekov, Maciej Grzeszczuk, Kinga Skorupska
+- **Published:** 2026-12-15
+- **Categories:** cs.HC
+- **Summary:** Space exploration missions require astronauts to perform standardized operational
+procedures under demanding environmental conditions, and VR has therefore become an
+important component of astronaut training. Many existing solutions, however, rely on
+high-end hardware and instructor-intensive workflows. This paper presents a lightweight,
+modular proof-of-concept training environment designed specifically for standalone VR
+headsets. The system recreates selected Lunar Gateway operational scenarios, including
+zero-gravity locomotion, emergency response and EVA procedures, with contextual just-in-
+time instructional support. An initial user study (n=10) with participants without prior
+spaceflight experience examined user experience, task execution and immediate knowledge
+recall. Although the~study is exploratory and limited by its sample size, it
+demonstrates the feasibility of delivering a modular VR environment on resource-
+constrained standalone hardware and lays the groundwork for future adaptive training
+environments incorporating continuous human-performance assessment.
+
