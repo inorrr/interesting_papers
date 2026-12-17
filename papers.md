@@ -4604,3 +4604,30 @@ demonstrates the feasibility of delivering a modular VR environment on resource-
 constrained standalone hardware and lays the groundwork for future adaptive training
 environments incorporating continuous human-performance assessment.
 
+### 2026-12-17 - A person-centred approach to human-agent collaboration: User heterogeneity and the role of partner identity
+
+- **arXiv:** [2612.26126v1](http://arxiv.org/abs/2612.26126v1)
+- **PDF:** [2612.26126v1.pdf](https://arxiv.org/pdf/2612.26126v1)
+- **Authors:** Jianan Zhou, Ranya Aloufi, David Boyle, Talya Porat, Nejra van Zalk
+- **Published:** 2026-12-16
+- **Categories:** cs.HC
+- **Summary:** Human-agent collaboration is not experienced uniformly across users, yet this
+heterogeneity is often obscured by variable-centred analyses that focus on population-
+level relationships and provide limited insight into how multiple user characteristics
+combine within individuals. This study employed Latent Profile Analysis (LPA), a person-
+centred approach, to identify distinct profiles based on AI-related orientation and
+collaborative disposition (N = 241). Four profiles were identified: AI-cautious,
+modestly collaborative; AI-receptive, collaborative; AI-engaged, collaborative; AI-
+enthusiastic, highly collaborative. The study investigated how these profiles manifested
+in collaboration with an LLM-powered chatbot, presented as a transparently disclosed AI
+partner or as a purported human partner, in the NASA Moon Survival Task. Specifically,
+the study examined whether these profiles were associated with functional, experiential,
+and social-relational dimensions of collaboration, and whether these associations varied
+by partner identity (AI vs. human). Results showed that profile differences emerged in
+subjective collaboration experience but not objective collaboration outcome. Stronger
+differences were observed in partner perceptions, with differences in perceived warmth,
+trust, and closeness amplified when the partner was identified as AI. This study
+demonstrates the value of person-centred approaches for understanding user heterogeneity
+in human-agent interaction and offers implications for the inclusive design of AI
+collaborators.
+
