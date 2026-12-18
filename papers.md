@@ -4631,3 +4631,28 @@ demonstrates the value of person-centred approaches for understanding user heter
 in human-agent interaction and offers implications for the inclusive design of AI
 collaborators.
 
+### 2026-12-18 - IMA-XR: A Modular Architecture for Lifelong-Learning Motion Agents in XR
+
+- **arXiv:** [2612.28180v1](http://arxiv.org/abs/2612.28180v1)
+- **PDF:** [2612.28180v1.pdf](https://arxiv.org/pdf/2612.28180v1)
+- **Authors:** Bertram Taetz, Janki Dodiya, Armin Grasnick, Gabriele Bleser-Taetz
+- **Published:** 2026-12-17
+- **Categories:** cs.RO, cs.AI, cs.HC
+- **Summary:** Virtual agents in Extended Reality (XR) increasingly need to interpret human movement,
+respond to language and scene context, and produce embodied actions under real-time and
+computational constraints. This paper presents IMA-XR, a conceptual architecture and
+research agenda for interactive motion agents based on Small Foundation Models (SFMs)
+and continual personalization. Building on an initial XR motion-agent architecture and
+offline prototype, IMA-XR generalizes the system perspective by integrating multimodal
+capture, scene-aware reasoning, motion-language processing, hybrid modular memory, and
+embodied execution in a closed interaction loop. It outlines a continual-learning design
+that combines retrieval-based in-context adaptation with parameter-efficient in-weight
+learning, and discusses proactive clarification and contact-aware physical interaction
+as architectural capabilities. Four application scenarios, sign-language assistance,
+humanoid robotics and assembly, industrial ergonomics, and healthcare, illustrate the
+intended scope. Finally, the paper proposes evaluation dimensions for motion-language
+quality, scene and contact consistency, real-time performance, continual adaptation, and
+user-centered effectiveness. The contribution is architectural and conceptual: a
+complete implementation and empirical validation of the integrated framework remain
+future work.
+
