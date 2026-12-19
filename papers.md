@@ -4656,3 +4656,25 @@ user-centered effectiveness. The contribution is architectural and conceptual: a
 complete implementation and empirical validation of the integrated framework remain
 future work.
 
+### 2026-12-19 - FoodBody: Exploring Multidimensional Human Self-Prediction with Personalized AI Agents in Everyday Eating Decisions
+
+- **arXiv:** [2612.27967v1](http://arxiv.org/abs/2612.27967v1)
+- **PDF:** [2612.27967v1.pdf](https://arxiv.org/pdf/2612.27967v1)
+- **Authors:** Minsol Michelle Kim, Chelsea E. Boccagno, Navya Tiwari, Chenyu Zhang, Paul Pu Liang
+- **Published:** 2026-12-17
+- **Categories:** cs.HC, cs.AI
+- **Summary:** Beyond improving AI's ability to model and predict users, can we help people better
+anticipate the outcomes of their own choices? We explore human self-prediction as an
+explicit design and evaluation target for personalized AI. We present FoodBody, a mobile
+app supporting repeated prediction-experience-reflection practice, with agents drawing
+on personal histories to resurface past experiences (Retrospective) or suggest forecast-
+informed alternatives (Prospective) at subsequent meal decisions. In a three-week mixed-
+methods field study (N = 34; 1,011 logged meals), participants were randomly assigned to
+predict either multidimensional Body outcomes or Decision satisfaction, with on-demand
+AI support during Week 2. Self-prediction accuracy improved significantly within both
+conditions during and after AI support relative to baseline; experienced decision
+satisfaction increased more under Decision focus; and self-reported Body-Food Choice
+Congruence increased from pre- to post-study. Despite higher ratings for Prospective
+support, interviews revealed distinct uses for both orientations, informing when and how
+personal agents can support human self-prediction in everyday decisions.
+
