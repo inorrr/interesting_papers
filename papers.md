@@ -4678,3 +4678,33 @@ Congruence increased from pre- to post-study. Despite higher ratings for Prospec
 support, interviews revealed distinct uses for both orientations, informing when and how
 personal agents can support human self-prediction in everyday decisions.
 
+### 2026-12-20 - Digital Twins for Chemical Engineering Research, Education, and Outreach
+
+- **arXiv:** [2612.27644v1](http://arxiv.org/abs/2612.27644v1)
+- **PDF:** [2612.27644v1.pdf](https://arxiv.org/pdf/2612.27644v1)
+- **Authors:** Victor M. Zavala, Angan Mukherjee, Joseph C. Flory
+- **Published:** 2026-12-16
+- **Categories:** cs.CY, cs.ET, cs.HC
+- **Summary:** We present a perspective on what digital twins are and how they can serve chemical
+engineering research, education, and outreach. We view a digital twin as a virtual
+replica of a physical system that provides an immersive experience of its behavior, as a
+flight simulator does for an aircraft, and that can be used offline or connected to
+online data. We outline the key interconnected elements of a digital twin: data,
+physics, decisions, visualization, and inference. We argue that visualization is a
+central element of a digital twin that enables a realistic, interactive, 3D rendering of
+the system that is driven by a physical model and by data; inference is also a key
+element, as this extends visualization to variables that cannot be observed (e.g.,
+internal states). Because a twin integrates these elements in a single object that can
+be examined at several scales (e.g., from molecular to equipment and to process scales),
+it also fosters systems thinking and multi-scale thinking. We emphasize that the
+creation of digital twins has been greatly facilitated by the emergence of large
+language models, which make it easier to generate, orchestrate, and validate visual
+renderings, physical models, algorithms, and interfaces that a twin requires. This
+allows practitioners and students to build twins, but we highlight that verification via
+engineering judgment and data is key to enable realism and consistency. We also
+highlight the synergy between digital twins and video games, in order to emphasize how
+twins are powerful tools that enable education and outreach. We describe the concept,
+philosophy, and workflow that we used to design a collection of twins with a state-of-
+the-art language model that connect different chemical engineering concepts and that
+target different uses and audiences.
+
