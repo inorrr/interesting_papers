@@ -4708,3 +4708,24 @@ philosophy, and workflow that we used to design a collection of twins with a sta
 the-art language model that connect different chemical engineering concepts and that
 target different uses and audiences.
 
+### 2026-12-21 - Embedding Human Spatial Experience in Architectural Design Tools: An HCI Bridging Lens across Cognitive Science, Neuroscience, AI and Design
+
+- **arXiv:** [2612.27567v1](http://arxiv.org/abs/2612.27567v1)
+- **PDF:** [2612.27567v1.pdf](https://arxiv.org/pdf/2612.27567v1)
+- **Authors:** Esen K. Tütüncü, Yang Chen Lin, Lara Gregorians, Nayeon Kim, Yuqin Zhong, Bon Adriel Aseniero, et al.
+- **Published:** 2026-12-16
+- **Categories:** cs.HC
+- **Summary:** Architectural design shapes human spatial experience: how people perceive, navigate,
+feel, and act in built environments. Yet design tools, including increasingly capable AI
+systems, mostly evaluate geometry and physical performance rather than human experience.
+Relevant knowledge exists across cognitive science, neuroscience, environmental
+psychology, design computing, architectural practice, and HCI, but these communities
+differ in how they define experience, produce evidence, and translate it into design
+decisions. This workshop brings them together, using HCI as a bridging lens: its focus
+on people, interaction, and situated decisions can connect experiential evidence with
+design needs and tool interactions. Participants will identify concrete design questions
+at these intersections, explore how experience-informed tools and workflows can help
+designers and occupants voice concerns, interpret evidence, and compare alternatives,
+and build a shared research agenda. Outcomes include a research roadmap, collaboration
+pathways, and a shared vocabulary across communities.
+
