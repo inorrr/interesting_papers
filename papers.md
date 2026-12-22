@@ -4729,3 +4729,33 @@ designers and occupants voice concerns, interpret evidence, and compare alternat
 and build a shared research agenda. Outcomes include a research roadmap, collaboration
 pathways, and a shared vocabulary across communities.
 
+### 2026-12-22 - Beyond Knowledge Transfer: Non-Human Embodiment for Environmental Education
+
+- **arXiv:** [2612.35200v1](http://arxiv.org/abs/2612.35200v1)
+- **PDF:** [2612.35200v1.pdf](https://arxiv.org/pdf/2612.35200v1)
+- **Authors:** Htet Htet June Han, Qi Zhen Hwang, Zhao Weidong, Mou Qi Teo, Runze Cai, Anand Bhojan
+- **Published:** 2026-12-21
+- **Categories:** cs.HC
+- **Summary:** Effective conservation education must communicate ecological facts while also making
+distant environmental threats personally meaningful. Virtual reality (VR) may support
+this goal by allowing learners to experience such threats from a non-human perspective,
+yet it remains unclear whether embodied interactive VR primarily improves factual
+learning, affective engagement, or both. We present EcoShift VR, a dual-ecosystem
+experience in which users embody either a Sunda pangolin facing pollution and poaching
+or a blue shark facing pollution and bycatch. We evaluated EcoShift VR in a controlled
+2x2 between-subjects study (N=40) comparing Medium (embodied interactive VR vs. lecture-
+style informational video) and Ecosystem (terrestrial vs. marine). As the media differed
+jointly in immersion, embodiment, agency, and interaction, their individual
+contributions cannot be isolated. All four conditions showed significant within-group
+factual knowledge gains after Holm--Bonferroni correction across the four paired
+comparisons, with no significant Medium effect on knowledge gain. Before multiplicity
+correction, 10 of the 13 Medium effects were statistically significant and favored
+embodied interactive VR, including nature connectedness, state empathy, perceived
+environmental awareness, and several curiosity and inquisitiveness measures.After Holm--
+Bonferroni adjustment across the 13 Medium comparisons, only the three state-empathy
+subscales (affective, cognitive, and associative) and the post-experience domain-
+specific curiosity composite remained statistically significant. A secondary within-
+condition analysis also identified a significant increase in nature connectedness for VR
+--Marine (p_Holm=.0053), although the overall Medium effect on nature connectedness did
+not survive correction.
+
