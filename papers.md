@@ -4759,3 +4759,30 @@ condition analysis also identified a significant increase in nature connectednes
 --Marine (p_Holm=.0053), although the overall Medium effect on nature connectedness did
 not survive correction.
 
+### 2026-12-23 - ClarifyVA: Uncertainty-Aware Proactive Clarification for Human-LLM Agent Collaborative Visual Analytics
+
+- **arXiv:** [2612.34785v1](http://arxiv.org/abs/2612.34785v1)
+- **PDF:** [2612.34785v1.pdf](https://arxiv.org/pdf/2612.34785v1)
+- **Authors:** Yuheng Zhao, Xinhang Xie, Yicheng Gao, Tongyu Wu, Jielin Feng, Yu Zhang, et al.
+- **Published:** 2026-12-21
+- **Categories:** cs.HC
+- **Summary:** Large language model (LLM) agents increasingly support visual analytics by generating
+data processing, statistical analysis, and visualization workflows from natural-language
+queries. However, ambiguous queries can produce plausible workflows that misalign with
+users' latent intent, requiring costly post-hoc correction. Preventing such misalignment
+requires agents to identify consequential ambiguity before execution while avoiding
+unnecessary interruptions. We introduce ClarifyVA, an uncertainty-aware proactive
+clarification framework for agentic visual analytics that uses a decision-theoretic
+method for determining what and whether to clarify. ClarifyVA approximates uncertainty
+about users' latent analytical intent through a belief distribution over generated
+candidate plans and identifies key divergent decision dimensions among plans. It selects
+clarification questions by balancing their expected value of clarification against
+interaction cost to decide whether and what to clarify. User responses will update the
+plan belief across multi-turn collaboration, progressively constraining the agent's
+execution. We implement ClarifyVA as an interactive prototype and evaluate it through a
+technical evaluation, case studies, and a user study. ClarifyVA improved outcome
+accuracy and clarification quality on controlled tasks, supported open-ended expert
+analysis, and increased perceived alignment and trust while reducing workload. These
+results demonstrate that proactive clarification can support more reliable and efficient
+human-LLM agent visual analytics.
+
