@@ -4786,3 +4786,25 @@ analysis, and increased perceived alignment and trust while reducing workload. T
 results demonstrate that proactive clarification can support more reliable and efficient
 human-LLM agent visual analytics.
 
+### 2026-12-24 - Guidelines for Using LLM-Based Personas in Automated Evaluation: Lessons from 27 Human-Centered Datasets
+
+- **arXiv:** [2612.39256v1](http://arxiv.org/abs/2612.39256v1)
+- **PDF:** [2612.39256v1.pdf](https://arxiv.org/pdf/2612.39256v1)
+- **Authors:** Mingyuan Zhong, James Fogarty, Jacob O. Wobbrock
+- **Published:** 2026-12-23
+- **Categories:** cs.HC
+- **Summary:** LLM personas are increasingly used in human-centered evaluation tasks, including user
+experience and accessibility evaluation, yet their effectiveness across tasks remains
+under-explored. There is especially strong concern when LLMs are used to represent
+people with different needs and lived experiences. We surveyed and analyzed 27 open
+datasets to investigate: (1) when to use persona-based prompting, (2) how to utilize a
+person's history, and (3) how to estimate a group's distribution of opinions. Our
+findings include: personas can help detect user-specific issues but may also increase
+false positives; an individual's rating history can improve prediction accuracy, but not
+item ranking alignment; prompting with multiple different personas on the same question
+provides little additional predictive value compared to prompting only once. We
+synthesize all our findings into 11 design guidelines. Although our experiments focus on
+structured tasks, they reveal strategies and risks that may inform more complex persona
+applications. An interactive version of the guidelines is available at https://llm-
+persona.github.io/ .
+
