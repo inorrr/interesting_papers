@@ -4916,3 +4916,28 @@ contextualized conceptual and analytical framework for examining children's
 conversational agency in CAI and advocates for conversational agency as a core design
 consideration in supporting children's communicative needs.
 
+### 2026-12-29 - Contextual Design Friction to Foster Mindful Interaction in Human-AI Collaboration
+
+- **arXiv:** [2612.44473v1](http://arxiv.org/abs/2612.44473v1)
+- **PDF:** [2612.44473v1.pdf](https://arxiv.org/pdf/2612.44473v1)
+- **Authors:** Junti Zhang, Yugin Tan, Renwen Zhang, Yitian Yang, Yi-Chieh Lee
+- **Published:** 2026-12-28
+- **Categories:** cs.HC
+- **Summary:** The drive toward frictionless AI systems promises efficiency but risks fostering
+mindless AI reliance, eroding the critical engagement and user control essential to
+meaningful human-AI collaboration. To counter this, researchers have proposed design
+friction, which strategically constrains AI outputs to disrupt heuristic acceptance and
+prompt analytical thinking. However, existing frictional designs have been evaluated
+only within single-task settings, leaving their cross-context efficacy unexamined, which
+is increasingly problematic as general-purpose generative AI is now deployed across
+tasks with widely varying cognitive demands. We operationalized two frictional design
+features: deliberate uncertainty and deliberate withholding, and evaluated them in a
+between-subjects experiment across four task contexts varying in stakes and creativity
+demand. We found that the effectiveness of AI friction is conditional on specific task
+characteristics. Deliberate uncertainty elevated critical thinking under high stakes,
+but offered little under low stakes. Deliberate withholding promoted autonomy and
+solution diversity in high-creativity tasks, but actively degraded task accuracy in low-
+creativity ones. We synthesize these findings into a contextual framework that reframes
+the design question from whether to introduce friction toward which form of friction
+suits which configuration of task demand.
+
