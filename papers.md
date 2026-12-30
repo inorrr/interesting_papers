@@ -4941,3 +4941,24 @@ creativity ones. We synthesize these findings into a contextual framework that r
 the design question from whether to introduce friction toward which form of friction
 suits which configuration of task demand.
 
+### 2026-12-30 - EmbleMR: Gaze-Gesture Multimodal Interaction with Real-World Objects in Mixed Reality
+
+- **arXiv:** [2612.45946v1](http://arxiv.org/abs/2612.45946v1)
+- **PDF:** [2612.45946v1.pdf](https://arxiv.org/pdf/2612.45946v1)
+- **Authors:** Gangtae Park, Juyoung Lee, Hyunyoung Han, Jieun Han, Ian Oakley
+- **Published:** 2026-12-29
+- **Categories:** cs.HC
+- **Summary:** Head-mounted displays (HMDs) continuously sense users' gaze, head, hands, and
+surroundings, yet object-centric interaction in Mixed Reality (MR) still largely relies
+on object-anchored GUIs and voice commands. We propose EmbleMR, a gaze-gesture
+multimodal interaction technique that uses gaze to select a target object and hand
+gestures to specify an action. Through a gesture elicitation study, we derived a user-
+defined gesture vocabulary for 11 referents and then implemented an open-source pipeline
+on Android XR that supports a selected, representative set of seven of them. In a user
+study comparing EmbleMR with UI and voice-based baselines, EmbleMR was the fastest
+overall and was never significantly slower than UI. Subjective user experience diverged
+by action: gestures were favored for tasks including follow-up manipulation or multiple
+targets; UI for simple single-step tasks; Voice+Gaze for open-ended queries. We use
+these quantitative and qualitative results to derive design guidelines for object-
+centric interaction in MR.
+
