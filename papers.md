@@ -4962,3 +4962,25 @@ targets; UI for simple single-step tasks; Voice+Gaze for open-ended queries. We 
 these quantitative and qualitative results to derive design guidelines for object-
 centric interaction in MR.
 
+### 2026-12-31 - Exploring Road Crossing Challenges and Accessible eHMI Concepts for Deaf and Hard-of-Hearing Pedestrians: A Multidisciplinary Focus Group Study
+
+- **arXiv:** [2612.48580v1](http://arxiv.org/abs/2612.48580v1)
+- **PDF:** [2612.48580v1.pdf](https://arxiv.org/pdf/2612.48580v1)
+- **Authors:** Wenge Xu, Foroogh Hajiseyedjavadi, Mark Colley
+- **Published:** 2026-12-30
+- **Categories:** cs.HC
+- **Summary:** External human-machine interfaces (eHMIs) have been proposed to facilitate communication
+between automated vehicles (AVs) and pedestrians. However, limited research has explored
+their accessibility for d/Deaf and hard-of-hearing (DHH) pedestrians. We conducted a
+multidisciplinary focus group study with 12 participants, comprising six DHH people and
+six relevant stakeholders, to investigate existing road crossing challenges and the
+perceived accessibility of six visual eHMI concepts. Our findings highlight challenges
+associated with limited access to auditory information, visual attention demands,
+environmental conditions, and interactions with other road users. Participants
+identified user requirements for accessible eHMIs, including clear communication of
+vehicle states, public education, redundant communication cues, standardisation, and
+reliable operation across environmental conditions. We further identified perceived
+benefits, disadvantages, and concerns associated with each eHMI concept. These findings
+provide qualitative insights and design considerations for developing more accessible
+and inclusive AV-pedestrian communication.
+
